@@ -8,6 +8,8 @@ brew trust cuesoftinc/tap
 brew install --cask cueprise
 ```
 
+From a clone, `make help` lists the same steps as targets.
+
 | Cask | App |
 | --- | --- |
 | `cueprise` | Cueprise desktop app for tills and their devices |
