@@ -1,9 +1,9 @@
 cask "cueprise" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.3"
-  sha256 arm:   "dfd10fadb35ff2ea29ee6ed1595741194831e93a29e60bcd4792b2960ccac08c",
-         intel: "f254b0ce8160a9b66272445daa4cc28ff5f991080b0786d274e8dc869959ed5e"
+  version "1.1.4"
+  sha256 arm:   "24619f708bb29f94c45a15b59dc52af4b0a310c9869ca741151e9f4494c8e5bc",
+         intel: "89cdc5896cfdc077bc412faac560e9c37619cd1eb5d92b491d06f655ad32fbe9"
 
   url "https://github.com/cuesoftinc/homebrew-tap/releases/download/cueprise-v#{version}/Cueprise-#{version}-mac-#{arch}.zip"
   name "Cueprise"
