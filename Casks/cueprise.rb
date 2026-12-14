@@ -1,16 +1,16 @@
 cask "cueprise" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.4"
-  sha256 arm:   "24619f708bb29f94c45a15b59dc52af4b0a310c9869ca741151e9f4494c8e5bc",
-         intel: "89cdc5896cfdc077bc412faac560e9c37619cd1eb5d92b491d06f655ad32fbe9"
+  version "1.1.10"
+  sha256 arm:   "58480fb70167f880d6144005de8a2d360af46fba36967da05ce590308483b0f4",
+         intel: "5001bfe63c9f8a49f82c071b4407efe14cdea15c551a1f5d753f5dd6d97eda5d"
 
   url "https://github.com/cuesoftinc/homebrew-tap/releases/download/cueprise-v#{version}/Cueprise-#{version}-mac-#{arch}.zip"
   name "Cueprise"
   desc "Desktop app for Cueprise tills and their devices"
   homepage "https://cueprise.cuesoft.io/"
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Cueprise.app"
 

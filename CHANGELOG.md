@@ -12,7 +12,7 @@ Tags keep the `cueprise-v` prefix, so this file does not follow the repository-t
 
 ### Changed
 
-- Release [cueprise-v1.1.10](https://github.com/cuesoftinc/homebrew-tap/releases/tag/cueprise-v1.1.10) published for macOS, Windows and Linux. The cask in this tap was not bumped for it and still installs 1.1.4.
+- Release [cueprise-v1.1.10](https://github.com/cuesoftinc/homebrew-tap/releases/tag/cueprise-v1.1.10) published for macOS, Windows and Linux. The cask now installs 1.1.10, with both Mac zip checksums taken from the release assets, and requires macOS 13 Ventura or later to match the app.
 
 ## [1.1.9] - 2026-12-11
 
